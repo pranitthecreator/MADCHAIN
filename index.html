@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MadChain</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    color: #fff;
+    text-shadow: 2px 2px #000;
+  }
+  .dare-card {
+    background: rgba(255,255,255,0.1);
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 1.3rem;
+    max-width: 600px;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+  }
+  .dare-card:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.2);
+  }
+  button {
+    margin-top: 40px;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background: #fff;
+    border: none;
+    border-radius: 12px;
+    color: #ff4b2b;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.2s;
+  }
+  button:hover {
+    transform: scale(1.05);
+    background: #ffebeb;
+  }
+</style>
+</head>
+<body>
+
+<h1>MadChain</h1>
+
+<div class="dare-card">🔥 Click to see your mind trick!</div>
+<div class="dare-card">💥 Can you handle the secret challenge?</div>
+<div class="dare-card">⚡ Dare yourself to continue!</div>
+
+<button onclick="goToNext()">Start the Madness</button>
+
+<script>
+  function goToNext() {
+    window.location.href = "https://2ndsite.vercel.app"; // Site 2
+  }
+</script>
+
+</body>
+</html>
